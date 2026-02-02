@@ -1,0 +1,255 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "微软雅黑", "Meiryo", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 应用容器 */
+.app-container {
+  flex: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  width: 100%;
+}
+
+/* 应用头部 */
+.app-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #eee;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+/* 歌曲容器 */
+.song-container {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  max-width: 210mm; /* A4宽度 */
+  min-height: 297mm; /* A4高度 */
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* 歌曲头部 */
+.song-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.song-header h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.song-meta {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* 歌词容器 */
+.lyric-container {
+  margin-bottom: 2rem;
+}
+
+.lyric-item {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+.lyric-item:hover {
+  background-color: #f0f0f0;
+}
+
+.jp-lyric {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.cn-lyric {
+  font-size: 1rem;
+  color: #666;
+  padding-left: 10px;
+  border-left: 3px solid #ccc;
+  line-height: 1.5;
+}
+
+/* 歌曲导航 */
+.song-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.nav-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #45a049;
+}
+
+.print-btn {
+  background-color: #2196F3;
+}
+
+.print-btn:hover {
+  background-color: #1976D2;
+}
+
+/* 打印样式 */
+@media print {
+  .app-header,
+  .song-nav,
+  .song-index {
+    display: none;
+  }
+  
+  .song-container {
+    box-shadow: none;
+    padding: 0;
+  }
+  
+  .lyric-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  @page {
+    margin: 2cm;
+  }
+}
+
+/* 歌曲索引 */
+.song-index {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.index-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #333;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.index-btn:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.1);
+}
+
+.index-btn.active {
+  background-color: #4CAF50;
+  color: white;
+  border-color: #4CAF50;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1rem;
+  }
+
+  .song-container {
+    padding: 1.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .song-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .jp-lyric {
+    font-size: 1.1rem;
+  }
+
+  .cn-lyric {
+    font-size: 0.9rem;
+  }
+
+  .nav-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .index-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .song-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .jp-lyric {
+    font-size: 1rem;
+  }
+
+  .cn-lyric {
+    font-size: 0.8rem;
+  }
+
+  .lyric-item {
+    padding: 0.8rem;
+  }
+}
