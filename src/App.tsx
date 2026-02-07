@@ -4,6 +4,7 @@ import lyricsData from './lyrics.json'
 
 interface Lyric {
   jp: string
+  jpRuby?: string
   cn: string
 }
 
@@ -45,7 +46,10 @@ function App() {
         <div className="lyric-container">
           {currentSong.lyrics.map((lyric, index) => (
             <div key={index} className="lyric-item">
-              <p className="jp-lyric">{lyric.jp}</p>
+              <p 
+                className="jp-lyric"
+                dangerouslySetInnerHTML={{ __html: lyric.jpRuby || lyric.jp }}
+              />
               <p className="cn-lyric">{lyric.cn}</p>
             </div>
           ))}

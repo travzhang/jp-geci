@@ -318,5 +318,282 @@
         "cn": "Promise you 为了你 这样的我会奋力拼搏"
       }
     ]
+  },
+  {
+    "title": "Butter-Fly",
+    "artist": "和田光司",
+    "source": "数码宝贝主题曲",
+    "lyrics": [
+      {
+        "jp": "ゴキゲンな蝶になって",
+        "jpRuby": "ゴキゲンな<ruby>蝶<rt>ちょう</rt></ruby>になって",
+        "cn": "好想化做一只蝴蝶"
+      },
+      {
+        "jp": "きらめく風に乗って",
+        "jpRuby": "きらめく<ruby>風<rt>かぜ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って",
+        "cn": "乘着微风振翅高飞"
+      },
+      {
+        "jp": "今すぐ",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>すぐ",
+        "cn": "现在马上"
+      },
+      {
+        "jp": "キミに会いに行こう",
+        "jpRuby": "キミに<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>こう",
+        "cn": "只想赶快和你见面"
+      },
+      {
+        "jp": "余計な事なんて",
+        "jpRuby": "<ruby>余計<rt>よけい</rt></ruby>な<ruby>事<rt>こと</rt></ruby>なんて",
+        "cn": "烦心的事放在一边"
+      },
+      {
+        "jp": "忘れた方がマシさ",
+        "jpRuby": "<ruby>忘<rt>わす</rt></ruby>れた<ruby>方<rt>ほう</rt></ruby>がマシさ",
+        "cn": "如果忘记那也无所谓"
+      },
+      {
+        "jp": "これ以上",
+        "jpRuby": "これ<ruby>以上<rt>いじょう</rt></ruby>",
+        "cn": "已经没有"
+      },
+      {
+        "jp": "シャレてる時間はない",
+        "jpRuby": "シャレてる<ruby>時間<rt>じかん</rt></ruby>はない",
+        "cn": "多余时间可以浪费"
+      },
+      {
+        "jp": "何がwow wow",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>がwow wow",
+        "cn": "似乎有 wow wow~"
+      },
+      {
+        "jp": "この空に届くのだろう",
+        "jpRuby": "この<ruby>空<rt>そら</rt></ruby>に<ruby>届<rt>とど</rt></ruby>くのだろう",
+        "cn": "什麼事会在这片晴空下出现"
+      },
+      {
+        "jp": "だけどwow wow",
+        "jpRuby": "だけどwow wow",
+        "cn": "就算是 wow wow~"
+      },
+      {
+        "jp": "明日の予定もわからない",
+        "jpRuby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>もわからない",
+        "cn": "面对未知的明天也要勇敢的去冒险"
+      },
+      {
+        "jp": "無限大な夢のあとの",
+        "jpRuby": "<ruby>無限大<rt>むげんだい</rt></ruby>な<ruby>夢<rt>ゆめ</rt></ruby>のあとの",
+        "cn": "在无限延伸的梦想后面"
+      },
+      {
+        "jp": "何もない世の中じゃ",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>もない<ruby>世<rt>よ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>じゃ",
+        "cn": "穿越冷酷无情的世界"
+      },
+      {
+        "jp": "そうさ愛しい",
+        "jpRuby": "そうさ<ruby>愛<rt>いと</rt></ruby>しい",
+        "cn": "不想要输给自己"
+      },
+      {
+        "jp": "思いも負けそうになるけど",
+        "jpRuby": "<ruby>想<rt>おも</rt></ruby>いも<ruby>負<rt>ま</rt></ruby>けそうになるけど",
+        "cn": "有你的美丽记忆会让我更加努力"
+      },
+      {
+        "jp": "Stayしがちなイメージだらけの",
+        "jpRuby": "Stayしがちなイメージだらけの",
+        "cn": "相信希望有天会实现"
+      },
+      {
+        "jp": "頼りない翼でも",
+        "jpRuby": "<ruby>頼<rt>たよ</rt></ruby>りない<ruby>翼<rt>つばさ</rt></ruby>でも",
+        "cn": "即使偶尔会遇上难题"
+      },
+      {
+        "jp": "きっと飛べるさ",
+        "jpRuby": "きっと<ruby>飛<rt>と</rt></ruby>べるさ",
+        "cn": "朝着梦勇往直前"
+      },
+      {
+        "jp": "Oh my love",
+        "jpRuby": "Oh my love",
+        "cn": "Oh my love"
+      },
+      {
+        "jp": "ウカレタ蝶になって",
+        "jpRuby": "ウカレタ<ruby>蝶<rt>ちょう</rt></ruby>になって",
+        "cn": "仿佛蝴蝶展开双翼"
+      },
+      {
+        "jp": "一途な風に乗って",
+        "jpRuby": "<ruby>一途<rt>いちず</rt></ruby>な<ruby>風<rt>かぜ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って",
+        "cn": "一路迎着微风飞行"
+      },
+      {
+        "jp": "どこまでも",
+        "jpRuby": "どこまでも",
+        "cn": "直到我和你"
+      },
+      {
+        "jp": "キミに会いに行こう",
+        "jpRuby": "キミに<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>こう",
+        "cn": "约定相见不再分离"
+      },
+      {
+        "jp": "曖昧な言葉って",
+        "jpRuby": "<ruby>曖昧<rt>あいまい</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>って",
+        "cn": "对你倾吐我的心意"
+      },
+      {
+        "jp": "意外に便利だって",
+        "jpRuby": "<ruby>意外<rt>いがい</rt></ruby>に<ruby>便利<rt>べんり</rt></ruby>だって",
+        "cn": "没想到你真的愿意"
+      },
+      {
+        "jp": "叫んでる",
+        "jpRuby": "<ruby>叫<rt>さけ</rt></ruby>んでる",
+        "cn": "陪着我一起"
+      },
+      {
+        "jp": "ヒットソング聴きながら",
+        "jpRuby": "ヒットソング<ruby>聴<rt>き</rt></ruby>きながら",
+        "cn": "沉醉在幸福的旋律"
+      },
+      {
+        "jp": "何がwow wow",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>がwow wow",
+        "cn": "好像有WOW WOW～"
+      },
+      {
+        "jp": "この街に響くのだろう",
+        "jpRuby": "この<ruby>街<rt>まち</rt></ruby>に<ruby>響<rt>ひび</rt></ruby>くのだろう",
+        "cn": "什么声音悄悄从这街角响起"
+      },
+      {
+        "jp": "だけどwow wow 期待してても仕方ない",
+        "jpRuby": "だけどwow wow <ruby>期待<rt>きたい</rt></ruby>してても<ruby>仕方<rt>しかた</rt></ruby>ない",
+        "cn": "而现在WOW WOW～不想再空等让憧憬变成泡影"
+      },
+      {
+        "jp": "無限大な夢のあとの",
+        "jpRuby": "<ruby>無限大<rt>むげんだい</rt></ruby>な<ruby>夢<rt>ゆめ</rt></ruby>のあとの",
+        "cn": "在无限延伸的梦想后面"
+      },
+      {
+        "jp": "やるせない世の中じゃ",
+        "jpRuby": "やるせない<ruby>世<rt>よ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>じゃ",
+        "cn": "纵然世界再虚假多变"
+      },
+      {
+        "jp": "そうさ常識",
+        "jpRuby": "そうさ<ruby>常識<rt>じょうしき</rt></ruby>",
+        "cn": "不应该隐瞒欺骗"
+      },
+      {
+        "jp": "はずれも悪くはないかな",
+        "jpRuby": "はずれも<ruby>悪<rt>わる</rt></ruby>くはないかな",
+        "cn": "抱着得过且过的想法太可怜"
+      },
+      {
+        "jp": "Stayしそうなイメージを染めた",
+        "jpRuby": "Stayしそうなイメージを<ruby>染<rt>そ</rt></ruby>めた",
+        "cn": "相信希望有天会实现"
+      },
+      {
+        "jp": "ぎこちない翼でも",
+        "jpRuby": "ぎこちない<ruby>翼<rt>つばさ</rt></ruby>でも",
+        "cn": "真心能度过重重考验"
+      },
+      {
+        "jp": "きっと飛べるさ",
+        "jpRuby": "きっと<ruby>飛<rt>と</rt></ruby>べるさ",
+        "cn": "朝着梦勇往直前"
+      },
+      {
+        "jp": "Oh my love",
+        "jpRuby": "Oh my love",
+        "cn": "Oh my love"
+      },
+      {
+        "jp": "無限大な夢のあとの",
+        "jpRuby": "<ruby>無限大<rt>むげんだい</rt></ruby>な<ruby>夢<rt>ゆめ</rt></ruby>のあとの",
+        "cn": "在无限延伸的梦想后面"
+      },
+      {
+        "jp": "何もない世の中じゃ",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>もない<ruby>世<rt>よ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>じゃ",
+        "cn": "穿越冷酷无情的世界"
+      },
+      {
+        "jp": "そうさ愛しい",
+        "jpRuby": "そうさ<ruby>愛<rt>いと</rt></ruby>しい",
+        "cn": "不想要输给自己"
+      },
+      {
+        "jp": "思いも負けそうになるけど",
+        "jpRuby": "<ruby>想<rt>おも</rt></ruby>いも<ruby>負<rt>ま</rt></ruby>けそうになるけど",
+        "cn": "有你的美丽记忆会让我更加努力"
+      },
+      {
+        "jp": "Stayしがちなイメージだらけの",
+        "jpRuby": "Stayしがちなイメージだらけの",
+        "cn": "相信爱永远不会止息"
+      },
+      {
+        "jp": "頼りない翼でも",
+        "jpRuby": "<ruby>頼<rt>たよ</rt></ruby>りない<ruby>翼<rt>つばさ</rt></ruby>でも",
+        "cn": "即使偶尔会遇上难题"
+      },
+      {
+        "jp": "きっと飛べるさ",
+        "jpRuby": "きっと<ruby>飛<rt>と</rt></ruby>べるさ",
+        "cn": "一定能化险为夷"
+      },
+      {
+        "jp": "Oh yeah",
+        "jpRuby": "Oh yeah",
+        "cn": "Oh yeah"
+      },
+      {
+        "jp": "無限大な夢のあとの",
+        "jpRuby": "<ruby>無限大<rt>むげんだい</rt></ruby>な<ruby>夢<rt>ゆめ</rt></ruby>のあとの",
+        "cn": "在无限延伸的梦想后面"
+      },
+      {
+        "jp": "やるせない世の中じゃ",
+        "jpRuby": "やるせない<ruby>世<rt>よ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>じゃ",
+        "cn": "纵然世界再虚假多变"
+      },
+      {
+        "jp": "そうさ常識",
+        "jpRuby": "そうさ<ruby>常識<rt>じょうしき</rt></ruby>",
+        "cn": "不应该隐瞒欺骗"
+      },
+      {
+        "jp": "はずれも悪くはないかな",
+        "jpRuby": "はずれも<ruby>悪<rt>わる</rt></ruby>くはないかな",
+        "cn": "抱着得过且过的想法太可怜"
+      },
+      {
+        "jp": "Stayしそうなイメージを染めた",
+        "jpRuby": "Stayしそうなイメージを<ruby>染<rt>そ</rt></ruby>めた",
+        "cn": "相信希望有天会实现"
+      },
+      {
+        "jp": "ぎこちない翼でも",
+        "jpRuby": "ぎこちない<ruby>翼<rt>つばさ</rt></ruby>でも",
+        "cn": "真心能度过重重考验"
+      },
+      {
+        "jp": "きっと飛べるさ",
+        "jpRuby": "きっと<ruby>飛<rt>と</rt></ruby>べるさ",
+        "cn": "朝着梦勇往直前"
+      }
+    ]
   }
 ]
