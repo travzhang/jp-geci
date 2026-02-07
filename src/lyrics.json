@@ -745,5 +745,222 @@
         "cn": "朝着梦勇往直前"
       }
     ]
+  },
+  {
+    "title": "ブルーバード",
+    "artist": "いきものがかり",
+    "source": "火影忍者疾风传 OP",
+    "lyrics": [
+      {
+        "jp": "飛翔いたら 戻らないと言って",
+        "jpRuby": "<ruby>飛翔<rt>ひしょう</rt></ruby>いたら <ruby>戻<rt>もど</rt></ruby>らないと<ruby>言<rt>い</rt></ruby>って",
+        "cn": "展翅飞翔之际 请下定决心不再回头"
+      },
+      {
+        "jp": "目指したのは",
+        "jpRuby": "<ruby>目指<rt>めざ</rt></ruby>したのは",
+        "cn": "我们向往的目标"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "「悲しみ」はまだ覚えられず",
+        "jpRuby": "「<ruby>悲<rt>かな</rt></ruby>しみ」はまだ<ruby>覚<rt>おぼ</rt></ruby>えられず",
+        "cn": "还不曾知晓悲伤"
+      },
+      {
+        "jp": "「切なさ」は今つかみはじめた",
+        "jpRuby": "「<ruby>切<rt>せつ</rt></ruby>なさ」は<ruby>今<rt>いま</rt></ruby>つかみはじめた",
+        "cn": "此刻才刚开始体会何谓痛苦"
+      },
+      {
+        "jp": "あなたへと抱く この感情も",
+        "jpRuby": "あなたへと<ruby>抱<rt>いだ</rt></ruby>く この<ruby>感情<rt>かんじょう</rt></ruby>も",
+        "cn": "对你怀抱的这份感情"
+      },
+      {
+        "jp": "今「言叶」に変わっていく",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>「<ruby>言叶<rt>ことば</rt></ruby>」に<ruby>変<rt>か</rt></ruby>わっていく",
+        "cn": "此刻也化作言语"
+      },
+      {
+        "jp": "未知なる世界の",
+        "jpRuby": "<ruby>未知<rt>みち</rt></ruby>なる<ruby>世界<rt>せかい</rt></ruby>の",
+        "cn": "未知世界的那片"
+      },
+      {
+        "jp": "夢から目覚めて",
+        "jpRuby": "<ruby>夢<rt>ゆめ</rt></ruby>から<ruby>目覚<rt>めざ</rt></ruby>めて",
+        "cn": "从梦境中醒来"
+      },
+      {
+        "jp": "この羽根を広げ 飞び立つ",
+        "jpRuby": "この<ruby>羽根<rt>はね</rt></ruby>を<ruby>広<rt>ひろ</rt></ruby>げ <ruby>飞<rt>と</rt></ruby>び<ruby>立<rt>た</rt></ruby>つ",
+        "cn": "展开双翼 飞向天空"
+      },
+      {
+        "jp": "飛翔いたら 戻らないと言って",
+        "jpRuby": "<ruby>飛翔<rt>ひしょう</rt></ruby>いたら <ruby>戻<rt>もど</rt></ruby>らないと<ruby>言<rt>い</rt></ruby>って",
+        "cn": "展翅飞翔之际 请下定决心不再回头"
+      },
+      {
+        "jp": "目指したのは",
+        "jpRuby": "<ruby>目指<rt>めざ</rt></ruby>したのは",
+        "cn": "我们向往的目标"
+      },
+      {
+        "jp": "白い 白い あの雲",
+        "jpRuby": "<ruby>白<rt>しろ</rt></ruby>い <ruby>白<rt>しろ</rt></ruby>い あの<ruby>雲<rt>くも</rt></ruby>",
+        "cn": "是那雪白雪白的云朵"
+      },
+      {
+        "jp": "突き抜けたら",
+        "jpRuby": "<ruby>突<rt>つ</rt></ruby>き<ruby>抜<rt>ぬ</rt></ruby>けたら",
+        "cn": "冲破云层"
+      },
+      {
+        "jp": "みつかると知って",
+        "jpRuby": "みつかると<ruby>知<rt>し</rt></ruby>って",
+        "cn": "便能知晓"
+      },
+      {
+        "jp": "振り切るほど",
+        "jpRuby": "<ruby>振<rt>ふ</rt></ruby>り<ruby>切<rt>き</rt></ruby>るほど",
+        "cn": "奋力挣脱"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "愛想尽きたような音で",
+        "jpRuby": "<ruby>愛想<rt>あいそう</rt></ruby><ruby>尽<rt>つ</rt></ruby>きたような<ruby>音<rt>おと</rt></ruby>で",
+        "cn": "用那仿佛冷漠无情的声音"
+      },
+      {
+        "jp": "錆びれた古い窓は壊れた",
+        "jpRuby": "<ruby>錆<rt>さ</rt></ruby>びれた<ruby>古<rt>ふる</rt></ruby>い<ruby>窓<rt>まど</rt></ruby>は<ruby>壊<rt>こわ</rt></ruby>れた",
+        "cn": "锈迹斑斑的旧窗已破败不堪"
+      },
+      {
+        "jp": "見飽きたカゴは ほら捨てていく",
+        "jpRuby": "<ruby>見<rt>み</rt></ruby><ruby>飽<rt>あ</rt></ruby>きたカゴは ほら<ruby>捨<rt>す</rt></ruby>てていく",
+        "cn": "看腻的牢笼 就把它丢弃吧"
+      },
+      {
+        "jp": "振り返ることはもうない",
+        "jpRuby": "<ruby>振<rt>ふ</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>る<ruby>事<rt>こと</rt></ruby>はもうない",
+        "cn": "已经不会再回头"
+      },
+      {
+        "jp": "高鳴る鼓動に",
+        "jpRuby": "<ruby>高<rt>たか</rt></ruby><ruby>鳴<rt>な</rt></ruby>る<ruby>鼓動<rt>こどう</rt></ruby>に",
+        "cn": "剧烈的心跳"
+      },
+      {
+        "jp": "呼吸を預けて",
+        "jpRuby": "<ruby>呼吸<rt>こきゅう</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けて",
+        "cn": "将呼吸托付"
+      },
+      {
+        "jp": "この窓を蹴って 飛び立つ",
+        "jpRuby": "この<ruby>窓<rt>まど</rt></ruby>を<ruby>蹴<rt>け</rt></ruby>って <ruby>飛<rt>と</rt></ruby>び<ruby>立<rt>た</rt></ruby>つ",
+        "cn": "踢开这扇窗 飞向天空"
+      },
+      {
+        "jp": "駆け出したら 手にできると言って",
+        "jpRuby": "<ruby>駆<rt>か</rt></ruby>け<ruby>出<rt>だ</rt></ruby>したら <ruby>手<rt>て</rt></ruby>にできると<ruby>言<rt>い</rt></ruby>って",
+        "cn": "一旦开始奔跑 便说能够握在手中"
+      },
+      {
+        "jp": "いざなうのは",
+        "jpRuby": "いざなうのは",
+        "cn": "指引我们的"
+      },
+      {
+        "jp": "遠い 遠い あの声",
+        "jpRuby": "<ruby>遠<rt>とお</rt></ruby>い <ruby>遠<rt>とお</rt></ruby>い あの<ruby>声<rt>こえ</rt></ruby>",
+        "cn": "是那遥远遥远的声音"
+      },
+      {
+        "jp": "眩しすぎた あなたの手も握って",
+        "jpRuby": "<ruby>眩<rt>まぶ</rt></ruby>しすぎた あなたの<ruby>手<rt>て</rt></ruby>も<ruby>握<rt>にぎ</rt></ruby>って",
+        "cn": "太过耀眼 也紧握住你的手"
+      },
+      {
+        "jp": "求めるほど",
+        "jpRuby": "<ruby>求<rt>もと</rt></ruby>めるほど",
+        "cn": "越是追求"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "堕ちていくと わかっていた",
+        "jpRuby": "<ruby>堕<rt>お</rt></ruby>ちていくと わかっていた",
+        "cn": "明知会坠落"
+      },
+      {
+        "jp": "それでも 光を追い続けていくよ",
+        "jpRuby": "それでも <ruby>光<rt>ひかり</rt></ruby>を<ruby>追<rt>お</rt></ruby>い<ruby>続<rt>つづ</rt></ruby>けていくよ",
+        "cn": "即便如此 也要继续追逐光芒"
+      },
+      {
+        "jp": "飛翔いたら 戻れないと言って",
+        "jpRuby": "<ruby>飛翔<rt>ひしょう</rt></ruby>いたら <ruby>戻<rt>もど</rt></ruby>れないと<ruby>言<rt>い</rt></ruby>って",
+        "cn": "展翅飞翔之际 请下定决心不再回头"
+      },
+      {
+        "jp": "探したのは",
+        "jpRuby": "<ruby>探<rt>さが</rt></ruby>したのは",
+        "cn": "我们寻找的目标"
+      },
+      {
+        "jp": "白い 白い あの雲",
+        "jpRuby": "<ruby>白<rt>しろ</rt></ruby>い <ruby>白<rt>しろ</rt></ruby>い あの<ruby>雲<rt>くも</rt></ruby>",
+        "cn": "是那雪白雪白的云朵"
+      },
+      {
+        "jp": "突き抜けたら みつかると知って",
+        "jpRuby": "<ruby>突<rt>つ</rt></ruby>き<ruby>抜<rt>ぬ</rt></ruby>けたら みつかると<ruby>知<rt>し</rt></ruby>って",
+        "cn": "冲破云层 便能知晓"
+      },
+      {
+        "jp": "振り切るほど",
+        "jpRuby": "<ruby>振<rt>ふ</rt></ruby>り<ruby>切<rt>き</rt></ruby>るほど",
+        "cn": "奋力挣脱"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "蒼い 蒼い あの空",
+        "jpRuby": "<ruby>蒼<rt>あお</rt></ruby>い <ruby>蒼<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      },
+      {
+        "jp": "苍い 苍い あの空",
+        "jpRuby": "<ruby>苍<rt>あお</rt></ruby>い <ruby>苍<rt>あお</rt></ruby>い あの<ruby>空<rt>そら</rt></ruby>",
+        "cn": "是那湛蓝湛蓝的天空"
+      }
+    ]
   }
 ]
