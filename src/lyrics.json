@@ -154,9 +154,14 @@
         "cn": "比这更令人心碎的事情了"
       },
       {
-        "jp": "あの日の悲しみさえ あの日の苦しみさえ",
-        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しみさえ あの<ruby>日<rt>ひ</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみさえ",
-        "cn": "就连那天的悲伤 那天的痛苦"
+        "jp": "あの日の悲しみさえ",
+        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しみさえ",
+        "cn": "就连那天的悲伤"
+      },
+      {
+        "jp": "あの日の苦しみさえ",
+        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみさえ",
+        "cn": "那天的痛苦"
       },
       {
         "jp": "そのすべてを愛してた あなたとともに",
@@ -164,14 +169,144 @@
         "cn": "连同深爱着这一切的你 我都一并珍藏"
       },
       {
-        "jp": "胸に残り離れない 苦いレモンの匂い",
-        "jpRuby": "<ruby>胸<rt>むね</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>り<ruby>離<rt>はな</rt></ruby>れない <ruby>苦<rt>にが</rt></ruby>い<ruby>レモン<rt>れもん</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>い",
-        "cn": "苦涩的柠檬香气 始终在心头萦绕不散"
+        "jp": "胸に残り離れない",
+        "jpRuby": "<ruby>胸<rt>むね</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>り<ruby>離<rt>はな</rt></ruby>れない",
+        "cn": "始终在心头萦绕不散"
+      },
+      {
+        "jp": "苦いレモンの匂い",
+        "jpRuby": "<ruby>苦<rt>にが</rt></ruby>い<ruby>レモン<rt>れもん</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>い",
+        "cn": "苦涩的柠檬香气"
       },
       {
         "jp": "雨が降り止むまでは帰れない",
         "jpRuby": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>止<rt>や</rt></ruby>むまでは<ruby>帰<rt>かえ</rt></ruby>れない",
         "cn": "在雨停之前 我都无法归去"
+      },
+      {
+        "jp": "今でもあなたはわたしの光",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>でもあなたはわたしの<ruby>光<rt>ひかり</rt></ruby>",
+        "cn": "时至今日 你依然是我的光芒"
+      },
+      {
+        "jp": "暗闇であなたの背をなぞった",
+        "jpRuby": "<ruby>暗闇<rt>くらやみ</rt></ruby>であなたの<ruby>背<rt>せ</rt></ruby>をなぞった",
+        "cn": "在黑暗中描摹你的背影"
+      },
+      {
+        "jp": "その輪郭を鮮明に覚えている",
+        "jpRuby": "その<ruby>輪郭<rt>りんかく</rt></ruby>を<ruby>鮮明<rt>せんめい</rt></ruby>に<ruby>覚<rt>おぼ</rt></ruby>えている",
+        "cn": "你的轮廓 我依旧清晰铭记"
+      },
+      {
+        "jp": "受け止めきれないものと出会うたび",
+        "jpRuby": "<ruby>受<rt>う</rt></ruby>け<ruby>止<rt>と</rt></ruby>めきれないものと<ruby>出会<rt>であ</rt></ruby>うたび",
+        "cn": "每当遇见无法承受的事物"
+      },
+      {
+        "jp": "溢れてやまないのは涙だけ",
+        "jpRuby": "<ruby>溢<rt>あふ</rt></ruby>れてやまないのは<ruby>涙<rt>なみだ</rt></ruby>だけ",
+        "cn": "止不住汹涌而出的 唯有泪水"
+      },
+      {
+        "jp": "何をしていたの",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>をしていたの",
+        "cn": "那时的你 在做着什么"
+      },
+      {
+        "jp": "何を見ていたの",
+        "jpRuby": "<ruby>何<rt>なに</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていたの",
+        "cn": "看着什么"
+      },
+      {
+        "jp": "わたしの知らない横顔で",
+        "jpRuby": "わたしの<ruby>知<rt>し</rt></ruby>らない<ruby>横顔<rt>よこがお</rt></ruby>で",
+        "cn": "用着我从未见过的侧脸"
+      },
+      {
+        "jp": "どこかであなたが今",
+        "jpRuby": "どこかであなたが<ruby>今<rt>いま</rt></ruby>",
+        "cn": "若此刻的你 在某处也同我一般"
+      },
+      {
+        "jp": "わたしと同じ様な",
+        "jpRuby": "わたしと<ruby>同<rt>おな</rt></ruby>じ<ruby>様<rt>よう</rt></ruby>な",
+        "cn": "也同我一般"
+      },
+      {
+        "jp": "涙にくれ 淋しさの中にいるなら",
+        "jpRuby": "<ruby>涙<rt>なみだ</rt></ruby>にくれ <ruby>淋<rt>さび</rt></ruby>しさの<ruby>中<rt>なか</rt></ruby>にいるなら",
+        "cn": "淹没在泪水里 深陷孤寂之中"
+      },
+      {
+        "jp": "わたしのことなどどうか 忘れてください",
+        "jpRuby": "わたしの<ruby>事<rt>こと</rt></ruby>などどうか <ruby>忘<rt>わす</rt></ruby>れてください",
+        "cn": "就请你 务必把我忘记吧"
+      },
+      {
+        "jp": "そんなことを心から願うほどに",
+        "jpRuby": "そんな<ruby>事<rt>こと</rt></ruby>を<ruby>心<rt>こころ</rt></ruby>から<ruby>願<rt>ねが</rt></ruby>うほどに",
+        "cn": "我是如此真切地这般祈愿"
+      },
+      {
+        "jp": "今でもあなたはわたしの光",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>でもあなたはわたしの<ruby>光<rt>ひかり</rt></ruby>",
+        "cn": "时至今日 你依然是我的光芒"
+      },
+      {
+        "jp": "自分が思うより 恋をしていたあなたに",
+        "jpRuby": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>思<rt>おも</rt></ruby>うより <ruby>恋<rt>こい</rt></ruby>をしていたあなたに",
+        "cn": "原来我比自己想象中 还要深爱你"
+      },
+      {
+        "jp": "あれから思うように 息ができない",
+        "jpRuby": "あれから<ruby>思<rt>おも</rt></ruby>うように <ruby>息<rt>いき</rt></ruby>ができない",
+        "cn": "自那以后 我便难以如常呼吸"
+      },
+      {
+        "jp": "あんなに側にいたのにまるで嘘みたい",
+        "jpRuby": "あんなに<ruby>側<rt>そば</rt></ruby>にいたのにまるで<ruby>嘘<rt>うそ</rt></ruby>みたい",
+        "cn": "明明曾那样近在咫尺 却恍如谎言"
+      },
+      {
+        "jp": "とても忘れられないそれだけが確か",
+        "jpRuby": "とても<ruby>忘<rt>わす</rt></ruby>れられないそれだけが<ruby>確<rt>たし</rt></ruby>か",
+        "cn": "唯有这份刻骨铭心 是唯一真实"
+      },
+      {
+        "jp": "あの日の悲しみさえ",
+        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しみさえ",
+        "cn": "就连那天的悲伤"
+      },
+      {
+        "jp": "あの日の苦しみさえ",
+        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみさえ",
+        "cn": "那天的痛苦"
+      },
+      {
+        "jp": "そのすべてを愛してたあなたとともに",
+        "jpRuby": "そのすべてを<ruby>愛<rt>あい</rt></ruby>してたあなたとともに",
+        "cn": "连同深爱着这一切的你 我都一并珍藏"
+      },
+      {
+        "jp": "胸に残り離れない",
+        "jpRuby": "<ruby>胸<rt>むね</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>り<ruby>離<rt>はな</rt></ruby>れない",
+        "cn": "始终在心头萦绕不散"
+      },
+      {
+        "jp": "苦いレモンの匂い",
+        "jpRuby": "<ruby>苦<rt>にが</rt></ruby>い<ruby>レモン<rt>れもん</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>い",
+        "cn": "苦涩的柠檬香气"
+      },
+      {
+        "jp": "雨が降り止むまでは帰れない",
+        "jpRuby": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>止<rt>や</rt></ruby>むまでは<ruby>帰<rt>かえ</rt></ruby>れない",
+        "cn": "在雨停之前 我都无法归去"
+      },
+      {
+        "jp": "切り分けた果実の片方の様に",
+        "jpRuby": "<ruby>切<rt>き</rt></ruby>り<ruby>分<rt>わ</rt></ruby>けた<ruby>果実<rt>かじつ</rt></ruby>の<ruby>片方<rt>かたほう</rt></ruby>の<ruby>様<rt>よう</rt></ruby>に",
+        "cn": "如同被切开的果实的另一半"
       },
       {
         "jp": "今でもあなたはわたしの光",
