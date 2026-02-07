@@ -105,62 +105,77 @@
     "lyrics": [
       {
         "jp": "夢ならばどれほどよかったでしょう",
+        "jpRuby": "<ruby>夢<rt>ゆめ</rt></ruby>ならばどれほどよかったでしょう",
         "cn": "如果这一切只是梦境该有多好"
       },
       {
         "jp": "未だにあなたのことを夢にみる",
+        "jpRuby": "<ruby>未<rt>いま</rt></ruby>だにあなたの<ruby>事<rt>こと</rt></ruby>を<ruby>夢<rt>ゆめ</rt></ruby>にみる",
         "cn": "至今依旧会在梦中与你相遇"
       },
       {
         "jp": "忘れた物を取りに帰るように",
+        "jpRuby": "<ruby>忘<rt>わす</rt></ruby>れた<ruby>物<rt>もの</rt></ruby>を<ruby>取<rt>と</rt></ruby>りに<ruby>帰<rt>かえ</rt></ruby>るように",
         "cn": "仿佛为了拾回遗忘之物"
       },
       {
         "jp": "古びた思い出の埃を払う",
+        "jpRuby": "<ruby>古<rt>ふる</rt></ruby>びた<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>の<ruby>埃<rt>ほこり</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
         "cn": "轻轻拂去尘封回忆上的尘埃"
       },
       {
         "jp": "戻らない幸せがあることを",
+        "jpRuby": "<ruby>戻<rt>もど</rt></ruby>らない<ruby>幸<rt>しあわ</rt></ruby>せがある<ruby>事<rt>こと</rt></ruby>を",
         "cn": "最后是你教会了我"
       },
       {
         "jp": "最後にあなたが教えてくれた",
+        "jpRuby": "<ruby>最後<rt>さいご</rt></ruby>にあなたが<ruby>教<rt>おし</rt></ruby>えてくれた",
         "cn": "世上存在着无法挽回的幸福"
       },
       {
         "jp": "言えずに隠してた昏い過去も",
+        "jpRuby": "<ruby>言<rt>い</rt></ruby>えずに<ruby>隠<rt>かく</rt></ruby>してた<ruby>昏<rt>くら</rt></ruby>い<ruby>過去<rt>かこ</rt></ruby>も",
         "cn": "那些未曾言说、深藏心底的灰暗过往"
       },
       {
         "jp": "あなたがいなきゃ永遠に昏いまま",
+        "jpRuby": "あなたがいなきゃ<ruby>永遠<rt>えいえん</rt></ruby>に<ruby>昏<rt>くら</rt></ruby>いまま",
         "cn": "若没有你，将永远沉沦黑暗"
       },
       {
         "jp": "きっともうこれ以上 傷つくことなど",
+        "jpRuby": "きっともうこれ<ruby>以上<rt>いじょう</rt></ruby> <ruby>傷<rt>きず</rt></ruby>つく<ruby>事<rt>こと</rt></ruby>など",
         "cn": "我深知这世上再也不会有"
       },
       {
         "jp": "ありはしないとわかっている",
+        "jpRuby": "ありはしないとわかっている",
         "cn": "比这更令人心碎的事情了"
       },
       {
         "jp": "あの日の悲しみさえ あの日の苦しみさえ",
+        "jpRuby": "あの<ruby>日<rt>ひ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しみさえ あの<ruby>日<rt>ひ</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみさえ",
         "cn": "就连那天的悲伤 那天的痛苦"
       },
       {
         "jp": "そのすべてを愛してた あなたとともに",
+        "jpRuby": "そのすべてを<ruby>愛<rt>あい</rt></ruby>してた あなたとともに",
         "cn": "连同深爱着这一切的你 我都一并珍藏"
       },
       {
         "jp": "胸に残り離れない 苦いレモンの匂い",
+        "jpRuby": "<ruby>胸<rt>むね</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>り<ruby>離<rt>はな</rt></ruby>れない <ruby>苦<rt>にが</rt></ruby>い<ruby>レモン<rt>れもん</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>い",
         "cn": "苦涩的柠檬香气 始终在心头萦绕不散"
       },
       {
         "jp": "雨が降り止むまでは帰れない",
+        "jpRuby": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>止<rt>や</rt></ruby>むまでは<ruby>帰<rt>かえ</rt></ruby>れない",
         "cn": "在雨停之前 我都无法归去"
       },
       {
         "jp": "今でもあなたはわたしの光",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>でもあなたはわたしの<ruby>光<rt>ひかり</rt></ruby>",
         "cn": "时至今日 你依然是我的光芒"
       }
     ]
