@@ -321,83 +321,158 @@
     "source": "魔女の条件 主題歌",
     "lyrics": [
       {
-        "jp": "最後のキスは",
-        "cn": "最后的吻"
+        "jp": "最後のキスはタバコの flavor がした",
+        "jpRuby": "<ruby>最後<rt>さいご</rt></ruby>のキスはタバコの flavor がした",
+        "cn": "最后的吻带着淡淡的香烟味道"
       },
       {
-        "jp": "タバコのflavorがした",
-        "cn": "带着淡淡的香烟味道"
-      },
-      {
-        "jp": "苦くてせつない香り",
+        "jp": "ニガくてせつない香り",
+        "jpRuby": "ニガくてせつない<ruby>香<rt>かお</rt></ruby>り",
         "cn": "苦涩又令人心碎的香气"
       },
       {
         "jp": "明日の今頃には",
+        "jpRuby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>今<rt>いま</rt></ruby>ごろには",
         "cn": "明天的这个时候"
       },
       {
         "jp": "あなたはどこにいるんだろう",
+        "jpRuby": "あなたはどこにいるんだろう",
         "cn": "你会在哪里呢"
       },
       {
-        "jp": "誰を想ってるんだろう",
+        "jp": "誰を思ってるんだろう",
+        "jpRuby": "<ruby>誰<rt>だれ</rt></ruby>を<ruby>思<rt>おも</rt></ruby>ってるんだろう",
         "cn": "又在思念着谁呢"
       },
       {
-        "jp": "今はまだ悲しい love song",
-        "cn": "如今我还唱着悲伤的情歌"
-      },
-      {
-        "jp": "新しい歌 うたえるまで",
-        "cn": "直到能唱出崭新的歌为止"
-      },
-      {
-        "jp": "立ち止まる時間が",
-        "cn": "停滞不前的时光"
-      },
-      {
-        "jp": "動き出そうとしてる",
-        "cn": "正试图重新开始转动"
-      },
-      {
-        "jp": "忘れたくないことばかり",
-        "cn": "尽是些不愿忘记的回忆"
-      },
-      {
-        "jp": "私はきっと泣いてる",
-        "cn": "我一定在默默流泪"
-      },
-      {
-        "jp": "あなたを想ってるんだろう",
-        "cn": "一边流泪一边思念着你"
-      },
-      {
         "jp": "You are always gonna be my love",
+        "jpRuby": "You are always gonna be my love",
         "cn": "你永远都是我的挚爱"
       },
       {
         "jp": "いつか誰かとまた恋に落ちても",
+        "jpRuby": "いつか<ruby>誰<rt>だれ</rt></ruby>かとまた<ruby>恋<rt>こい</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちても",
         "cn": "就算某天与别人再次坠入爱河"
       },
       {
         "jp": "I'll remember to love",
+        "jpRuby": "I'll remember to love",
         "cn": "我也会记得如何去爱"
       },
       {
         "jp": "You taught me how",
+        "jpRuby": "You taught me how",
         "cn": "因为是你教会了我"
       },
       {
         "jp": "You are always gonna be the one",
+        "jpRuby": "You are always gonna be the one",
         "cn": "你永远都是我的唯一"
       },
       {
         "jp": "今はまだ悲しい love song",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>はまだ<ruby>悲<rt>かな</rt></ruby>しい love song",
         "cn": "如今我还唱着悲伤的情歌"
       },
       {
+        "jp": "新しい歌 歌えるまで",
+        "jpRuby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>歌<rt>うた</rt></ruby> <ruby>歌<rt>うた</rt></ruby>えるまで",
+        "cn": "直到能唱出崭新的歌为止"
+      },
+      {
+        "jp": "立ち止まる時間が",
+        "jpRuby": "<ruby>立<rt>た</rt></ruby>ち<ruby>止<rt>と</rt></ruby>まる<ruby>時間<rt>じかん</rt></ruby>が",
+        "cn": "停滞不前的时光"
+      },
+      {
+        "jp": "動き出そうとしてる",
+        "jpRuby": "<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>だ</rt></ruby>そうとしてる",
+        "cn": "正试图重新开始转动"
+      },
+      {
+        "jp": "忘れたくないことばかり",
+        "jpRuby": "<ruby>忘<rt>わす</rt></ruby>れたくない<ruby>事<rt>こと</rt></ruby>ばかり",
+        "cn": "尽是些不愿忘记的回忆"
+      },
+      {
+        "jp": "明日の今頃には",
+        "jpRuby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>今<rt>いま</rt></ruby>ごろには",
+        "cn": "明天的这个时候"
+      },
+      {
+        "jp": "私はきっと泣いている",
+        "jpRuby": "<ruby>私<rt>わたし</rt></ruby>はきっと<ruby>泣<rt>な</rt></ruby>いている",
+        "cn": "我一定在默默流泪"
+      },
+      {
+        "jp": "あなたを思ってるんだろう yeah-yeah-yeah",
+        "jpRuby": "あなたを<ruby>思<rt>おも</rt></ruby>ってるんだろう yeah-yeah-yeah",
+        "cn": "一边流泪一边思念着你 yeah-yeah-yeah"
+      },
+      {
+        "jp": "You will always be inside my heart",
+        "jpRuby": "You will always be inside my heart",
+        "cn": "你永远都在我心中"
+      },
+      {
+        "jp": "いつもあなただけの場所があるから",
+        "jpRuby": "いつもあなただけの<ruby>場所<rt>ばしょ</rt></ruby>があるから",
+        "cn": "因为在我心中永远有你的位置"
+      },
+      {
+        "jp": "I hope that I have a place in your heart too",
+        "jpRuby": "I hope that I have a place in your heart too",
+        "cn": "我也希望在你心中有一席之地"
+      },
+      {
+        "jp": "Now and forever you are still the one",
+        "jpRuby": "Now and forever you are still the one",
+        "cn": "此刻直至永恒 你依然是我的唯一"
+      },
+      {
+        "jp": "今はまだ悲しい love song",
+        "jpRuby": "<ruby>今<rt>いま</rt></ruby>はまだ<ruby>悲<rt>かな</rt></ruby>しい love song",
+        "cn": "如今我还唱着悲伤的情歌"
+      },
+      {
+        "jp": "新しい歌 歌えるまで oh, oh-oh",
+        "jpRuby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>歌<rt>うた</rt></ruby> <ruby>歌<rt>うた</rt></ruby>えるまで oh, oh-oh",
+        "cn": "直到能唱出崭新的歌为止 oh, oh-oh"
+      },
+      {
+        "jp": "You are always gonna be my love",
+        "jpRuby": "You are always gonna be my love",
+        "cn": "你永远都是我的挚爱"
+      },
+      {
+        "jp": "いつか誰かとまた恋に落ちても",
+        "jpRuby": "いつか<ruby>誰<rt>だれ</rt></ruby>かとまた<ruby>恋<rt>こい</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちても",
+        "cn": "就算某天与别人再次坠入爱河"
+      },
+      {
+        "jp": "I'll remember to love",
+        "jpRuby": "I'll remember to love",
+        "cn": "我也会记得如何去爱"
+      },
+      {
+        "jp": "You taught me how",
+        "jpRuby": "You taught me how",
+        "cn": "因为是你教会了我"
+      },
+      {
+        "jp": "You are always gonna be the one",
+        "jpRuby": "You are always gonna be the one",
+        "cn": "你永远都是我的唯一"
+      },
+      {
+        "jp": "まだ悲しい love song, yeah-yeah",
+        "jpRuby": "まだ<ruby>悲<rt>かな</rt></ruby>しい love song, yeah-yeah",
+        "cn": "还在唱着悲伤的情歌 yeah-yeah"
+      },
+      {
         "jp": "Now and forever",
+        "jpRuby": "Now and forever",
         "cn": "此刻直至永恒"
       }
     ]
