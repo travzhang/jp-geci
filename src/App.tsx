@@ -50,7 +50,7 @@ function App() {
                 className="jp-lyric"
                 dangerouslySetInnerHTML={{ __html: lyric.jpRuby || lyric.jp }}
               />
-              <p className="cn-lyric">{lyric.cn}</p>
+              {/* <p className="cn-lyric">{lyric.cn}</p> */}
             </div>
           ))}
         </div>
